@@ -1,6 +1,6 @@
 # K-Tech PowerGuard — Landing Page
 
-Official landing page for **K-Tech PowerGuard** (macOS menu bar app v1.0.7).
+Official landing page for **K-Tech PowerGuard** (macOS menu bar app v1.1.0).
 
 MacBook Neo–inspired battery & power management UI — alerts, Neo themes, glass settings, charging history.
 

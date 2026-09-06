@@ -11,7 +11,7 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>K-Tech PowerGuard v1.0.7 | MacBook Neo 向けバッテリー・電源管理</title>
+    <title>K-Tech PowerGuard v1.1.0 | MacBook Neo 向けバッテリー・電源管理</title>
     <meta name="description" content="Menu bar battery alerts for MacBook Neo and all Macs. 20%/80% thresholds, Neo 4-color themes, 5-level glass settings, charging history. Free on GitHub Releases.">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="author" content="K-Tech Studio">
@@ -21,7 +21,7 @@
     <link rel="alternate" hreflang="x-default" href="https://powerguard-lp.vercel.app/">
     <meta property="og:site_name" content="K-Tech Studio">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="K-Tech PowerGuard v1.0.7 | Mac Battery & Power Alerts">
+    <meta property="og:title" content="K-Tech PowerGuard v1.1.0 | Mac Battery & Power Alerts">
     <meta property="og:description" content="Smart menu bar battery alerts for MacBook Neo. Neo colors, glass UI, charging history. Free for all Mac.">
     <meta property="og:url" content="https://powerguard-lp.vercel.app/">
     <meta property="og:image" content="https://powerguard-lp.vercel.app/images/settings.png">
@@ -29,7 +29,7 @@
     <meta property="og:locale" content="ja_JP">
     <meta property="og:locale:alternate" content="en_US">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="K-Tech PowerGuard v1.0.7 | Mac Battery Alerts">
+    <meta name="twitter:title" content="K-Tech PowerGuard v1.1.0 | Mac Battery Alerts">
     <meta name="twitter:description" content="Menu bar battery alerts for MacBook Neo and all Macs. Free on GitHub Releases.">
     <meta name="twitter:image" content="https://powerguard-lp.vercel.app/images/settings.png">
     <meta name="twitter:image:alt" content="K-Tech PowerGuard settings on macOS">
@@ -61,7 +61,7 @@
           "description": "Menu bar battery notification app for MacBook Neo and all Mac models.",
           "applicationCategory": "UtilitiesApplication",
           "operatingSystem": "macOS",
-          "softwareVersion": "1.0.7",
+          "softwareVersion": "1.1.0",
           "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
           "author": { "@id": "https://k-tech-lab.vercel.app/#organization" }
         }
@@ -509,7 +509,7 @@
         <div class="container">
             <div class="badge-row">
                 <span class="badge neo">MacBook Neo · All Mac</span>
-                <span class="badge">v1.0.7</span>
+                <span class="badge">v1.1.0</span>
                 <span class="badge free">
                     <span class="lang-ja">無料 · MIT</span>
                     <span class="lang-en">Free · MIT</span>
@@ -521,8 +521,8 @@
                 <span class="lang-en"><em>Power & charging</em>,<br>guarded from your menu bar</span>
             </h1>
 
-            <p class="lead lang-ja">K-Tech PowerGuard は macOS メニューバー常駐アプリ。20% / 80% のしきい値通知、MacBook Neo 4色テーマ、ガラス効果5段、充電履歴と残量推移まで。すべての Mac で無料利用できます。</p>
-            <p class="lead lang-en">K-Tech PowerGuard lives in your menu bar—20% / 80% battery alerts, MacBook Neo 4-color themes, 5-level glass UI, charging history and 24h charts. Free for every Mac.</p>
+            <p class="lead lang-ja">K-Tech PowerGuard は macOS メニューバー常駐アプリ。20% / 80% のしきい値通知（同じ状態では1回、1時間止められる）、サイクル数と設計容量の表示、MacBook Neo 4色テーマ、ガラス効果5段、充電履歴と残量推移。すべての Mac で無料です。</p>
+            <p class="lead lang-en">K-Tech PowerGuard lives in your menu bar—20% / 80% alerts (once per state, mute for 1 hour), cycle count and design capacity, MacBook Neo 4-color themes, 5-level glass UI, charging history and 24h charts. Free for every Mac.</p>
 
             <div class="hero-cta">
                 <a href="https://github.com/crossbeat461-a11y/K-Tech-PowerGuard/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
@@ -554,8 +554,8 @@
                     <span class="icon">🔔</span>
                     <h3 class="lang-ja">20% / 80% アラート</h3>
                     <h3 class="lang-en">20% / 80% alerts</h3>
-                    <p class="lang-ja">下限で「充電を」、充電中の上限で「外すタイミング」を通知（しきい値は変更可）。</p>
-                    <p class="lang-en">Low-battery and “consider unplugging” alerts while charging. Thresholds are customizable.</p>
+                    <p class="lang-ja">下限で「充電を」、充電中の上限で「外すタイミング」を通知。同じ状態では1回。メニューから1時間止められます。</p>
+                    <p class="lang-en">Low-battery and “consider unplugging” alerts. Same state notifies once. Mute for 1 hour from the menu.</p>
                 </article>
                 <article class="feature-card">
                     <span class="icon">🎨</span>
@@ -577,6 +577,13 @@
                     <h3 class="lang-en">History & 24h chart</h3>
                     <p class="lang-ja">充電セッション、今日の駆動/充電時間、直近24時間の残量推移。</p>
                     <p class="lang-en">Charging sessions, daily on-battery time, and a 24-hour level chart.</p>
+                </article>
+                <article class="feature-card">
+                    <span class="icon">🔋</span>
+                    <h3 class="lang-ja">サイクル数・設計容量</h3>
+                    <h3 class="lang-en">Cycle count &amp; design capacity</h3>
+                    <p class="lang-ja">設定画面に表示のみ。充電の停止や寿命の判定には使いません。</p>
+                    <p class="lang-en">Shown in Settings only. Does not stop charging or judge battery life.</p>
                 </article>
                 <article class="feature-card">
                     <span class="icon">💻</span>
@@ -645,8 +652,8 @@
 
             <div style="text-align: center; margin-top: 32px;">
                 <a href="https://github.com/crossbeat461-a11y/K-Tech-PowerGuard/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                    <span class="lang-ja">⬇ Download v1.0.7</span>
-                    <span class="lang-en">⬇ Download v1.0.7</span>
+                    <span class="lang-ja">⬇ Download v1.1.0</span>
+                    <span class="lang-en">⬇ Download v1.1.0</span>
                 </a>
             </div>
         </div>
@@ -676,7 +683,7 @@
                 <a href="https://buymeacoffee.com/k_tech_studio" target="_blank" rel="noopener noreferrer">☕ Buy Me a Coffee</a>
                 <a href="https://k-tech-lab.vercel.app/" target="_blank" rel="noopener noreferrer">K-Tech Studio</a>
             </div>
-            <p class="footer-copy">K-Tech PowerGuard v1.0.7 · MIT · &copy; 2026 K-Tech Studio. Stay curious.</p>
+            <p class="footer-copy">K-Tech PowerGuard v1.1.0 · MIT · &copy; 2026 K-Tech Studio. Stay curious.</p>
             <div class="footer-meta">
                 <button type="button" onclick="togglePolicy()" class="btn-inline-text">About this site</button>
             </div>
