@@ -39,4 +39,4 @@ Settings → Pages → Branch: `main` / `/ (root)`
 
 - Download: https://github.com/crossbeat461-a11y/K-Tech-PowerGuard/releases/latest
 - App repo: https://github.com/crossbeat461-a11y/K-Tech-PowerGuard
-- K-Tech Studio: https://k-tech-lab.vercel.app/
+- K-Tech Lab: https://k-techlab.com/
